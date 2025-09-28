@@ -1,4 +1,4 @@
-# Task 2: ServerOps
+# Task 3: ServerOps
 
 This project is the frontend part of Task 1, created using React. It complements the REST API developed using Spring Boot (Task 1) by providing a user-friendly web interface to interact with the server data.
 
